@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="GameTileType" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/game_tiles/game_tile_type.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+tile_atlas_id = 0
+incline_game_height = 0
+movement_cost = 1
+surface_orientation = 0
+incline_rise = 0
+inaccessible = false
+water = false

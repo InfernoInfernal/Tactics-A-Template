@@ -1,0 +1,18 @@
+# Godot 4+ specific ignores
+.godot/
+*.import
+
+# Mono / C# (if used later)
+.mono/
+data_*/
+mono_crash.*.json
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
